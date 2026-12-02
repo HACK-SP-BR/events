@@ -66,20 +66,23 @@
     "id": "foton-noic",
     "status": "upcoming",
     "name": "Fóton Refratar (São Paulo) | NOIC & Hack SP",
-    "registrationUrl": "https://account.hacksp.org/attend/eventos/foton-noic",
-    "bannerUrl": "https://cdn.hacksp.org/events/foton/banner.png",
     "translations": {
       "pt": {
         "date": "13 de dezembro de 2026",
-        "location": "A definir - São Paulo",
-        "description": "Fóton é um hackathon de ciência e tecnologia para adolescentes feito pelo Hack SP em parceria com o NOIC"
+        "location": "AI House Brasil, Av. Brg. Luís Antônio, 4917 - Jardim Paulista, São Paulo - SP, 01401-002",
+        "description": "O Hack SP, em parceria com o NOIC, está organizando hackathons gratuitos para adolescentes em São Paulo, Fortaleza e online! \n\nTeremos comida, prêmios, brindes tutoriais para iniciantes. Tudo completamente gratuito. ",
+        "locationDescription": "A AI House Brasil é um espaço acolhedor, com clima de casa, onde pessoas interessadas em tecnologia e inteligência artificial se encontram para aprender, desenvolver projetos, trocar ideias e colaborar em um ambiente descontraído e criativo."
       },
       "en": {
         "date": "December 13th, 2026",
-        "location": "TBD - São Paulo",
-        "description": "Photon is a science and technology hackathon for teenagers organized by Hack SP in partnership with NOIC"
+        "location": "AI House Brasil, Av. Brg. Luís Antônio, 4917 - Jardim Paulista, São Paulo - SP, 01401-002",
+        "description": "Fóton is a science and technology hackathon for teenagers organized by Hack SP in partnership with Hack SP, in partnership with NOIC, is organizing free hackathons for teenagers in São Paulo, Fortaleza, and online!\n\nThere will be food, prizes, giveaways, and tutorials for beginners. All completely free of charge.",
+        "locationDescription": "AI House Brasil is a welcoming, home-like space where people interested in technology and AI come together to learn, build projects, exchange ideas, and collaborate in a relaxed, creative environment."
       }
     },
-    "photos": []
+    "photos": [],
+    "registrationUrl": "https://account.hacksp.org/attend/eventos/foton-noic",
+    "bannerUrl": "https://cdn.hacksp.org/events/foton/banner.png",
+    "googleMapsUrl": "https://maps.app.goo.gl/dD3chTwcx5qcMQBz9"
   }
 }
