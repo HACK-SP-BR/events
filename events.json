@@ -139,6 +139,10 @@
     "photos": [],
     "registrationUrl": "https://account.hacksp.org/attend/eventos/foton-noic",
     "bannerUrl": "https://cdn.hacksp.org/events/foton/banner.png",
-    "googleMapsUrl": "https://maps.app.goo.gl/dD3chTwcx5qcMQBz9"
+    "googleMapsUrl": "https://maps.app.goo.gl/dD3chTwcx5qcMQBz9",
+    "coordinates": {
+      "lat": -23.5832016,
+      "lng": -46.6684216
+    }
   }
 }
