@@ -71,13 +71,69 @@
         "date": "13 de dezembro de 2026",
         "location": "AI House Brasil, Av. Brg. Luís Antônio, 4917 - Jardim Paulista, São Paulo - SP, 01401-002",
         "description": "O Hack SP, em parceria com o NOIC, está organizando hackathons gratuitos para adolescentes em São Paulo, Fortaleza e online! \n\nTeremos comida, prêmios, brindes tutoriais para iniciantes. Tudo completamente gratuito. ",
-        "locationDescription": "A AI House Brasil é um espaço acolhedor, com clima de casa, onde pessoas interessadas em tecnologia e inteligência artificial se encontram para aprender, desenvolver projetos, trocar ideias e colaborar em um ambiente descontraído e criativo."
+        "locationDescription": "A AI House Brasil é um espaço acolhedor, com clima de casa, onde pessoas interessadas em tecnologia e inteligência artificial se encontram para aprender, desenvolver projetos, trocar ideias e colaborar em um ambiente descontraído e criativo.",
+        "details": {
+          "faq": [
+            {
+              "question": "Quanto custa?",
+              "answer": "Nada. O Fóton é completamente gratuito — comida, brindes e prêmios inclusos."
+            },
+            {
+              "question": "Preciso saber programar?",
+              "answer": "Não. Vai ter tutoriais para iniciantes, e a ideia é justamente aprender construindo durante o evento."
+            },
+            {
+              "question": "Quem pode participar?",
+              "answer": "Adolescentes curiosos por ciência e tecnologia. Não precisa ter experiência nenhuma."
+            },
+            {
+              "question": "Sou menor de idade. Preciso de autorização?",
+              "answer": "Sim. Depois de se inscrever, o seu responsável assina a autorização direto pela sua conta do Hack SP."
+            },
+            {
+              "question": "Como faço a inscrição?",
+              "answer": "Clique em \"Quero me inscrever\", entre na sua conta do Hack SP (ou crie uma) e confirme a inscrição no Fóton. No dia, é só mostrar o QR do crachá na entrada."
+            },
+            {
+              "question": "Onde vai ser?",
+              "answer": "AI House Brasil — Av. Brg. Luís Antônio, 4917, Jardim Paulista, São Paulo."
+            }
+          ]
+        }
       },
       "en": {
         "date": "December 13th, 2026",
         "location": "AI House Brasil, Av. Brg. Luís Antônio, 4917 - Jardim Paulista, São Paulo - SP, 01401-002",
-        "description": "Fóton is a science and technology hackathon for teenagers organized by Hack SP in partnership with Hack SP, in partnership with NOIC, is organizing free hackathons for teenagers in São Paulo, Fortaleza, and online!\n\nThere will be food, prizes, giveaways, and tutorials for beginners. All completely free of charge.",
-        "locationDescription": "AI House Brasil is a welcoming, home-like space where people interested in technology and AI come together to learn, build projects, exchange ideas, and collaborate in a relaxed, creative environment."
+        "description": "Hack SP, in partnership with NOIC, is organizing free hackathons for teenagers in São Paulo, Fortaleza, and online!\n\nThere will be food, prizes, giveaways, and tutorials for beginners. All completely free of charge.",
+        "locationDescription": "AI House Brasil is a welcoming, home-like space where people interested in technology and AI come together to learn, build projects, exchange ideas, and collaborate in a relaxed, creative environment.",
+        "details": {
+          "faq": [
+            {
+              "question": "How much does it cost?",
+              "answer": "Nothing. Fóton is completely free — food, swag and prizes included."
+            },
+            {
+              "question": "Do I need to know how to code?",
+              "answer": "No. There will be tutorials for beginners, and the whole point is to learn by building during the event."
+            },
+            {
+              "question": "Who can take part?",
+              "answer": "Teenagers curious about science and technology. No experience needed."
+            },
+            {
+              "question": "I'm under 18. Do I need permission?",
+              "answer": "Yes. After you sign up, your guardian signs the authorization right from your Hack SP account."
+            },
+            {
+              "question": "How do I sign up?",
+              "answer": "Click \"Sign me up\", log in to your Hack SP account (or create one) and confirm your registration for Fóton. On the day, just show your badge QR at the door."
+            },
+            {
+              "question": "Where is it?",
+              "answer": "AI House Brasil — Av. Brg. Luís Antônio, 4917, Jardim Paulista, São Paulo."
+            }
+          ]
+        }
       }
     },
     "photos": [],
